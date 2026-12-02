@@ -17,7 +17,7 @@ def view_expenses():
 
 def show_total():
     total = sum(amount for _, amount in expenses)
-    print(f"\nTotal spent: Rs. {total}\n")
+    print(f"\nTotal spent so far: Rs. {total}\n")
 
 def main():
     print("=== Welcome to Expense Tracker ===\n")
