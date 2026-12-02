@@ -20,13 +20,14 @@ def show_total():
     print(f"\nTotal spent: Rs. {total}\n")
 
 def main():
+    print("=== Welcome to Expense Tracker ===\n")
     while True:
         print("1. Add expense")
         print("2. View expenses")
         print("3. Show total")
         print("4. Exit")
         choice = input("Choose an option: ")
-
+        
         if choice == "1":
             add_expense()
         elif choice == "2":
